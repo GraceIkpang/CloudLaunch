@@ -45,7 +45,7 @@ The project demonstrates my understanding of **S3, IAM, and VPC fundamentals**.
 
 ### IAM Policy JSON
 
-```json
+json
 {
   "Version": "2012-10-17",
   "Statement": [
@@ -76,7 +76,7 @@ The project demonstrates my understanding of **S3, IAM, and VPC fundamentals**.
 
 ---
 
-## Account Details
+### Account Details
 Account ID: 7863-5946-5632
 Account Alias: (none)
 IAM Username: cloudlaunch-user
@@ -149,3 +149,4 @@ This design ensures:
 - Public services are isolated from private ones.
 - App and DB layers remain fully private (no 0.0.0.0/0 routes).
 - Strict least-privilege access control is enforced.
+
